@@ -1,0 +1,99 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official mongo-express image (library/mongo-express
+    # on Docker Hub, the Docker official image built from
+    # mongo-express/mongo-express-docker), version-pinned
+    # to 1.0.2-20-alpine3.19 for amd64 and arm64 (verified
+    # from the registry index; 1.0.2 is the newest stable
+    # upstream release and this is its newest official
+    # image tag), not latest.
+    image: mongo-express:1.0.2-20-alpine3.19
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # /data holds the user-editable MongoDB connection
+      # URL (mongodb-url.txt, seeded on first start), the
+      # generated Basic-auth password (.password) and the
+      # generated session/cookie secrets. Mounting the TOS
+      # data folder keeps them across restarts and
+      # upgrades. An empty folder is safe: the command
+      # below seeds every file on first start (verified
+      # live). mongo-express is a MongoDB administration
+      # UI, not a MongoDB server: a MongoDB server of your
+      # own is required, and mongodb-url.txt must point at
+      # it before the page opens (see the .lang).
+      - /Volume1/DockerAppData/__APP_ID__/data:/data
+    # Web UI port only (8081 inside the container): the
+    # administration UI is served from this one port.
+    ports:
+      - "18183:8081"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Basic authentication on (the image default; pinned
+      # explicitly). The login name is admin and the
+      # password is generated per installation by the
+      # command below: the upstream default password is a
+      # known fixed value and must never be used.
+      - ME_CONFIG_BASICAUTH=true
+      - ME_CONFIG_BASICAUTH_USERNAME=admin
+      # Admin features on (the image default; pinned
+      # explicitly) so all databases on the configured
+      # server can be viewed and edited.
+      - ME_CONFIG_MONGODB_ENABLE_ADMIN=true
+      # Listen on all interfaces inside the container (the
+      # image default; pinned explicitly).
+      - VCAP_APP_HOST=0.0.0.0
+      # The image entrypoint waits for the MongoDB server
+      # before starting; the command below has already
+      # waited for it, so keep that second wait short.
+      - ME_CONFIG_CONNECT_RETRIES=3
+    # No credential is packaged. The image ships a known
+    # fixed session secret and mongo-express falls back to
+    # a known fixed Basic-auth password, so this command
+    # generates a random password and random session and
+    # cookie secrets on first start, saves them in the TOS
+    # data folder (mode 600) and exports them; on later
+    # starts it reuses those files, so editing .password
+    # and restarting changes the login password. It also
+    # seeds mongodb-url.txt (mode 600, it can hold MongoDB
+    # credentials) with a localhost default if absent,
+    # never overwriting the user's edits. mongo-express
+    # cannot start at all until its MongoDB server is
+    # reachable (it connects before serving), so instead
+    # of crash-looping on the default, the command waits
+    # for the configured server, re-reading
+    # mongodb-url.txt every 5 seconds: edit that file to
+    # point at your MongoDB server and the app starts by
+    # itself. Replica-set (comma) and mongodb+srv URLs
+    # skip the wait and go straight to the image
+    # entrypoint. It then execs the image's own
+    # entrypoint unchanged.
+    command: ["bash", "-c", "mkdir -p /data; for f in .password .session_secret .cookie_secret; do if [ ! -s /data/$$f ]; then head -c 18 /dev/urandom | od -An -tx1 | tr -d ' \\n' > /data/$$f && chmod 600 /data/$$f; fi; done; if [ ! -e /data/mongodb-url.txt ]; then printf '%s\\n' 'mongodb://127.0.0.1:27017' > /data/mongodb-url.txt && chmod 600 /data/mongodb-url.txt; fi; ME_CONFIG_BASICAUTH_PASSWORD=$$(cat /data/.password); ME_CONFIG_SITE_SESSIONSECRET=$$(cat /data/.session_secret); ME_CONFIG_SITE_COOKIESECRET=$$(cat /data/.cookie_secret); export ME_CONFIG_BASICAUTH_PASSWORD ME_CONFIG_SITE_SESSIONSECRET ME_CONFIG_SITE_COOKIESECRET; while :; do url=$$(head -n 1 /data/mongodb-url.txt | tr -d ' \\r'); case \"$$url\" in *,*|mongodb+srv://*) break;; esac; work=$${url#*://}; work=$${work%%/*}; work=$${work%%\\?*}; work=$${work#*@}; case \"$$work\" in \\[*\\]*) host=$${work%%\\]*}; host=$${host#\\[}; rest=$${work#*\\]}; port=$${rest#:}; [ -n \"$$port\" ] || port=27017;; *:*) host=$${work%:*}; port=$${work##*:};; *) host=$$work; port=27017;; esac; if (exec 6<>/dev/tcp/$$host/$$port) 2>/dev/null; then break; fi; echo \"mongo-express: waiting for MongoDB at $$host:$$port - edit mongodb-url.txt in the app data folder to point at your MongoDB server\"; sleep 5; done; ME_CONFIG_MONGODB_URL=$$url; export ME_CONFIG_MONGODB_URL; exec /docker-entrypoint.sh mongo-express"]
+    # The connection is plain HTTP and mongo-express
+    # handles your MongoDB credentials and data, so use
+    # it only on a trusted LAN and never expose it to the
+    # internet (see the .lang, disclosed in all 26
+    # languages).
+    healthcheck:
+      # The image ships no HEALTHCHECK, so the compose
+      # probes the upstream health endpoint /status (which
+      # answers before any login) with the image's busybox
+      # wget. Until the configured MongoDB server is
+      # reachable the app is still waiting and this probe
+      # fails, which is the truthful state (see the
+      # .lang). Proxy variables are unset first so the
+      # probe always goes directly to loopback. Verified
+      # live: exit 0 against the running server, exit 1
+      # against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; wget -q -O /dev/null http://127.0.0.1:8081/status || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18183
+    protocol: http

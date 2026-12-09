@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the mongo-express TOS 7 Docker application.
+# File name MUST be: mongo-express.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express 是运行在您的 TerraMaster NAS 上的基于 Web 的 MongoDB 管理界面，全部在单个容器内。基于官方 mongo-express Docker Hub 容器镜像打包（MIT）。它是管理界面而非 MongoDB 服务器：您需要自己的 MongoDB 服务器。首次使用前，请将应用数据文件夹中的 mongodb-url.txt 编辑为您的 MongoDB 连接 URL（默认为 mongodb://127.0.0.1:27017）并重启；在该服务器可达之前，应用会等待且页面不会打开。使用 admin 登录，密码在首次启动时生成并保存为应用数据文件夹中的 .password 文件；编辑该文件并重启即可更改密码。未打包任何凭据。它使用明文 HTTP 并处理您的 MongoDB 凭据和数据，请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 62 MB。"
+
+[zh-hk]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express 是運行在您的 TerraMaster NAS 上的基於 Web 的 MongoDB 管理介面，全部在單個容器內。基於官方 mongo-express Docker Hub 容器映像打包（MIT）。它是管理介面而非 MongoDB 伺服器：您需要自己的 MongoDB 伺服器。首次使用前，請將應用程式資料夾中的 mongodb-url.txt 編輯為您的 MongoDB 連接 URL（預設為 mongodb://127.0.0.1:27017）並重新啟動；在該伺服器可達之前，應用程式會等待且頁面不會開啟。使用 admin 登入，密碼在首次啟動時生成並保存為應用程式資料夾中的 .password 檔案；編輯該檔案並重新啟動即可更改密碼。未打包任何憑據。它使用明文 HTTP 並處理您的 MongoDB 憑據和資料，請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 62 MB。"
+
+[en-us]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express is a web-based MongoDB administration interface on your TerraMaster NAS, in a single container. Packaged from the official mongo-express Docker Hub container image (MIT). It is an admin UI, not a MongoDB server: your own MongoDB server is required. Before first use, edit mongodb-url.txt in the app data folder to your MongoDB connection URL (default mongodb://127.0.0.1:27017) and restart; until that server is reachable the app waits and the page does not open. Sign in as admin with the password generated on first start and saved as .password in the app data folder; edit that file and restart to change it. No credential is packaged. It serves plain HTTP and handles your MongoDB credentials and data, so use it only on a trusted LAN and never expose it to the internet. First download about 62 MB."
+
+[ko-kr]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express는 TerraMaster NAS에서 단일 컨테이너로 실행되는 웹 기반 MongoDB 관리 인터페이스입니다. 공식 mongo-express Docker Hub 컨테이너 이미지(MIT)로 패키징되었습니다. MongoDB 서버가 아닌 관리 UI이므로 자체 MongoDB 서버가 필요합니다. 처음 사용하기 전에 앱 데이터 폴더의 mongodb-url.txt를 MongoDB 연결 URL(기본값 mongodb://127.0.0.1:27017)로 편집하고 다시 시작하십시오. 해당 서버에 연결할 수 있을 때까지 앱은 대기하며 페이지가 열리지 않습니다. admin으로 로그인하며, 비밀번호는 첫 시작 시 생성되어 앱 데이터 폴더의 .password 파일에 저장됩니다. 해당 파일을 편집하고 다시 시작하면 비밀번호를 변경할 수 있습니다. 패키징된 자격 증명은 없습니다. 평문 HTTP로 제공되며 MongoDB 자격 증명과 데이터를 다루므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 첫 다운로드는 약 62 MB입니다."
+
+[ja-jp]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express は TerraMaster NAS 上の単一コンテナで動く Web ベースの MongoDB 管理インターフェースです。公式 mongo-express Docker Hub コンテナイメージ（MIT）でパッケージングされています。MongoDB サーバではなく管理 UI のため、接続先の MongoDB サーバが別途必要です。初回使用前に、アプリデータフォルダの mongodb-url.txt をお使いの MongoDB 接続 URL（既定 mongodb://127.0.0.1:27017）に編集して再起動してください。そのサーバに到達できるまでアプリは待機し、ページは開きません。admin でログインし、パスワードは初回起動時に生成されアプリデータフォルダの .password に保存されます。そのファイルを編集して再起動すると変更できます。認証情報は同梱されていません。平文 HTTP で MongoDB の認証情報とデータを扱うため、信頼できる LAN のみで使用し、インターネットに公開しないでください。初回ダウンロードは約 62 MB です。"
+
+[de-de]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express ist eine webbasierte MongoDB-Verwaltungsoberfläche auf Ihrem TerraMaster NAS, in einem einzigen Container. Gepackt aus dem offiziellen mongo-express Container-Image von Docker Hub (MIT). Es ist eine Verwaltungsoberfläche, kein MongoDB-Server: Ihr eigener MongoDB-Server ist erforderlich. Bearbeiten Sie vor der ersten Verwendung mongodb-url.txt im App-Datenordner auf Ihre MongoDB-Verbindungs-URL (Standard mongodb://127.0.0.1:27017) und starten Sie neu; bis dieser Server erreichbar ist, wartet die App und die Seite öffnet sich nicht. Melden Sie sich als admin mit dem beim ersten Start generierten Passwort an, das als .password im App-Datenordner gespeichert wird; bearbeiten Sie diese Datei und starten Sie neu, um es zu ändern. Es sind keine Zugangsdaten enthalten. Es nutzt unverschlüsseltes HTTP und verarbeitet Ihre MongoDB-Zugangsdaten und Daten, verwenden Sie es daher nur in einem vertrauenswürdigen LAN und stellen Sie es niemals ins Internet. Erster Download etwa 62 MB."
+
+[fr-fr]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express est une interface d'administration MongoDB basée sur le Web sur votre NAS TerraMaster, dans un seul conteneur. Packagé à partir de l'image de conteneur officielle mongo-express sur Docker Hub (MIT). C'est une interface d'administration, pas un serveur MongoDB : votre propre serveur MongoDB est requis. Avant la première utilisation, modifiez mongodb-url.txt dans le dossier de données de l'application avec votre URL de connexion MongoDB (par défaut mongodb://127.0.0.1:27017) et redémarrez ; tant que ce serveur n'est pas joignable, l'application attend et la page ne s'ouvre pas. Connectez-vous en tant qu'admin avec le mot de passe généré au premier démarrage et enregistré sous le nom .password dans le dossier de données ; modifiez ce fichier et redémarrez pour le changer. Aucun identifiant n'est inclus. Il sert du HTTP en clair et traite vos identifiants et données MongoDB, utilisez-le donc uniquement sur un LAN de confiance et ne l'exposez jamais à Internet. Premier téléchargement environ 62 Mo."
+
+[it-it]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express è un'interfaccia di amministrazione MongoDB basata sul Web sul tuo NAS TerraMaster, in un singolo contenitore. Pacchettizzata dall'immagine contenitore ufficiale mongo-express su Docker Hub (MIT). È un'interfaccia di amministrazione, non un server MongoDB: è necessario il tuo server MongoDB. Prima del primo utilizzo, modifica mongodb-url.txt nella cartella dati dell'app con il tuo URL di connessione MongoDB (predefinito mongodb://127.0.0.1:27017) e riavvia; finché quel server non è raggiungibile, l'app attende e la pagina non si apre. Accedi come admin con la password generata al primo avvio e salvata come .password nella cartella dati dell'app; modifica quel file e riavvia per cambiarla. Nessuna credenziale è inclusa. Serve HTTP in chiaro e gestisce le tue credenziali e i tuoi dati MongoDB, quindi usala solo su una LAN affidabile e non esporla mai a Internet. Primo download circa 62 MB."
+
+[es-es]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express es una interfaz de administración de MongoDB basada en web en su NAS TerraMaster, en un solo contenedor. Empaquetada desde la imagen de contenedor oficial mongo-express en Docker Hub (MIT). Es una interfaz de administración, no un servidor MongoDB: se requiere su propio servidor MongoDB. Antes del primer uso, edite mongodb-url.txt en la carpeta de datos de la aplicación con su URL de conexión a MongoDB (predeterminada mongodb://127.0.0.1:27017) y reinicie; hasta que ese servidor sea accesible, la aplicación espera y la página no se abre. Inicie sesión como admin con la contraseña generada en el primer inicio y guardada como .password en la carpeta de datos; edite ese archivo y reinicie para cambiarla. No se incluye ninguna credencial. Sirve HTTP sin cifrar y maneja sus credenciales y datos de MongoDB, así que úsela solo en una LAN de confianza y nunca la exponga a Internet. Primera descarga de unos 62 MB."
+
+[hu-hu]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "A mongo-express egy webalapú MongoDB adminisztrációs felület a TerraMaster NAS-án, egyetlen konténerben. A hivatalos mongo-express Docker Hub konténerképből csomagolva (MIT). Ez egy adminisztrációs felület, nem MongoDB szerver: saját MongoDB szerver szükséges. Első használat előtt szerkessze az alkalmazás adatmappájában lévő mongodb-url.txt fájlt a MongoDB kapcsolati URL-jére (alapértelmezett mongodb://127.0.0.1:27017), és indítsa újra; amíg az a szerver nem érhető el, az alkalmazás várakozik, és az oldal nem nyílik meg. Jelentkezzen be adminként az első indításkor generált, az alkalmazás adatmappájában .password néven mentett jelszóval; a fájl szerkesztésével és újraindítással módosíthatja. Nincs csomagolt hitelesítő adat. Titkosítatlan HTTP-t szolgál ki, és a MongoDB hitelesítő adatait és adatait kezeli, ezért csak megbízható LAN-on használja, és soha ne tegye ki az internetre. Első letöltés körülbelül 62 MB."
+
+[pl-pl]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express to internetowy interfejs administracyjny MongoDB na Twoim NAS TerraMaster, w jednym kontenerze. Spakowany z oficjalnego obrazu kontenera mongo-express na Docker Hub (MIT). To interfejs administracyjny, a nie serwer MongoDB: wymagany jest własny serwer MongoDB. Przed pierwszym użyciem edytuj plik mongodb-url.txt w folderze danych aplikacji, wpisując swój adres URL połączenia MongoDB (domyślnie mongodb://127.0.0.1:27017), i uruchom ponownie; dopóki ten serwer nie będzie osiągalny, aplikacja czeka, a strona się nie otwiera. Zaloguj się jako admin hasłem wygenerowanym przy pierwszym uruchomieniu i zapisanym jako .password w folderze danych aplikacji; edytuj ten plik i uruchom ponownie, aby je zmienić. Żadne dane logowania nie są dołączone. Obsługuje niezaszyfrowane HTTP i przetwarza Twoje dane logowania i dane MongoDB, więc używaj go tylko w zaufanej sieci LAN i nigdy nie wystawiaj do Internetu. Pierwsze pobranie około 62 MB."
+
+[tr-tr]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express, TerraMaster NAS'ınızda tek bir kapsayıcıda çalışan web tabanlı bir MongoDB yönetim arayüzüdür. Resmi mongo-express Docker Hub kapsayıcı görüntüsünden paketlenmiştir (MIT). Bu bir yönetim arayüzüdür, MongoDB sunucusu değildir: kendi MongoDB sunucunuz gereklidir. İlk kullanımdan önce uygulama veri klasöründeki mongodb-url.txt dosyasını MongoDB bağlantı URL'nizle (varsayılan mongodb://127.0.0.1:27017) düzenleyin ve yeniden başlatın; bu sunucuya ulaşılana kadar uygulama bekler ve sayfa açılmaz. İlk başlatmada oluşturulan ve uygulama veri klasöründe .password olarak kaydedilen parolayla admin olarak giriş yapın; değiştirmek için bu dosyayı düzenleyip yeniden başlatın. Paketlenmiş kimlik bilgisi yoktur. Şifresiz HTTP sunar ve MongoDB kimlik bilgilerinizi ve verilerinizi işler, bu yüzden yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın. İlk indirme yaklaşık 62 MB."
+
+[ru-ru]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express — это веб-интерфейс администрирования MongoDB на вашем NAS TerraMaster в одном контейнере. Упакован из официального образа контейнера mongo-express на Docker Hub (MIT). Это интерфейс администрирования, а не сервер MongoDB: требуется ваш собственный сервер MongoDB. Перед первым использованием отредактируйте mongodb-url.txt в папке данных приложения, указав URL подключения к MongoDB (по умолчанию mongodb://127.0.0.1:27017), и перезапустите; пока этот сервер недоступен, приложение ждёт и страница не открывается. Войдите как admin с паролем, сгенерированным при первом запуске и сохранённым как .password в папке данных приложения; отредактируйте этот файл и перезапустите, чтобы изменить его. Никакие учётные данные не упакованы. Используется незашифрованный HTTP, обрабатываются ваши учётные данные и данные MongoDB, поэтому используйте только в доверенной локальной сети и никогда не открывайте в интернет. Первая загрузка около 62 МБ."
+
+[pt-pt]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "O mongo-express é uma interface de administração MongoDB baseada na web no seu NAS TerraMaster, num único contentor. Empacotado a partir da imagem de contentor oficial mongo-express no Docker Hub (MIT). É uma interface de administração, não um servidor MongoDB: é necessário o seu próprio servidor MongoDB. Antes da primeira utilização, edite mongodb-url.txt na pasta de dados da aplicação com o seu URL de ligação MongoDB (predefinido mongodb://127.0.0.1:27017) e reinicie; até esse servidor estar acessível, a aplicação aguarda e a página não abre. Inicie sessão como admin com a palavra-passe gerada no primeiro arranque e guardada como .password na pasta de dados da aplicação; edite esse ficheiro e reinicie para a alterar. Nenhuma credencial está incluída. Serve HTTP simples e trata as suas credenciais e dados MongoDB, por isso utilize apenas numa LAN de confiança e nunca o exponha à Internet. Primeira transferência de cerca de 62 MB."
+
+[cs-cz]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express je webové administrační rozhraní MongoDB na vašem NAS TerraMaster v jednom kontejneru. Zabaleno z oficiálního obrazu kontejneru mongo-express na Docker Hub (MIT). Je to administrační rozhraní, nikoli server MongoDB: je vyžadován vlastní server MongoDB. Před prvním použitím upravte soubor mongodb-url.txt ve složce dat aplikace na svou adresu URL připojení MongoDB (výchozí mongodb://127.0.0.1:27017) a restartujte; dokud nebude tento server dostupný, aplikace čeká a stránka se neotevře. Přihlaste se jako admin heslem vygenerovaným při prvním spuštění a uloženým jako .password ve složce dat aplikace; úpravou tohoto souboru a restartem jej změníte. Nejsou zabaleny žádné přihlašovací údaje. Poskytuje nešifrované HTTP a zpracovává vaše přihlašovací údaje a data MongoDB, proto jej používejte pouze v důvěryhodné síti LAN a nikdy jej nevystavujte internetu. První stažení přibližně 62 MB."
+
+[da-dk]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express er en webbaseret MongoDB-administrationsgrænseflade på din TerraMaster NAS i en enkelt container. Pakket fra det officielle mongo-express container-image på Docker Hub (MIT). Det er en administrationsgrænseflade, ikke en MongoDB-server: din egen MongoDB-server er påkrævet. Før første brug skal du redigere mongodb-url.txt i appens datamappe til din MongoDB-forbindelses-URL (standard mongodb://127.0.0.1:27017) og genstarte; indtil den server kan nås, venter appen, og siden åbner ikke. Log ind som admin med adgangskoden, der genereres ved første start og gemmes som .password i appens datamappe; rediger den fil og genstart for at ændre den. Ingen legitimationsoplysninger er pakket. Den serverer ukrypteret HTTP og håndterer dine MongoDB-legitimationsoplysninger og data, så brug den kun på et betroet LAN, og udsæt den aldrig for internettet. Første download cirka 62 MB."
+
+[nl-nl]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express is een webgebaseerde MongoDB-beheerinterface op uw TerraMaster NAS, in één container. Verpakt vanuit de officiële mongo-express containerimage op Docker Hub (MIT). Het is een beheerinterface, geen MongoDB-server: uw eigen MongoDB-server is vereist. Bewerk vóór het eerste gebruik mongodb-url.txt in de gegevensmap van de app naar uw MongoDB-verbindings-URL (standaard mongodb://127.0.0.1:27017) en start opnieuw; totdat die server bereikbaar is, wacht de app en opent de pagina niet. Meld u aan als admin met het wachtwoord dat bij de eerste start is gegenereerd en als .password in de gegevensmap van de app is opgeslagen; bewerk dat bestand en start opnieuw om het te wijzigen. Er zijn geen inloggegevens verpakt. Het serveert onversleutelde HTTP en verwerkt uw MongoDB-inloggegevens en gegevens, dus gebruik het alleen op een vertrouwd LAN en stel het nooit bloot aan internet. Eerste download ongeveer 62 MB."
+
+[nb-no]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express er et nettbasert MongoDB-administrasjonsgrensesnitt på TerraMaster NAS-en din, i én enkelt container. Pakket fra det offisielle mongo-express containerbildet på Docker Hub (MIT). Det er et administrasjonsgrensesnitt, ikke en MongoDB-server: din egen MongoDB-server kreves. Før første bruk redigerer du mongodb-url.txt i appens datamappe til MongoDB-tilkoblings-URL-en din (standard mongodb://127.0.0.1:27017) og starter på nytt; til den serveren er tilgjengelig, venter appen og siden åpnes ikke. Logg inn som admin med passordet som genereres ved første start og lagres som .password i appens datamappe; rediger den filen og start på nytt for å endre det. Ingen legitimasjon er pakket. Den serverer ukryptert HTTP og håndterer MongoDB-legitimasjonen og dataene dine, så bruk den bare på et pålitelig LAN og aldri eksponer den for internett. Første nedlasting omtrent 62 MB."
+
+[sv-se]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express är ett webbaserat MongoDB-administrationsgränssnitt på din TerraMaster NAS, i en enda container. Paketerat från den officiella mongo-express-containeravbilden på Docker Hub (MIT). Det är ett administrationsgränssnitt, inte en MongoDB-server: din egen MongoDB-server krävs. Före första användningen redigerar du mongodb-url.txt i appens datamapp till din MongoDB-anslutnings-URL (standard mongodb://127.0.0.1:27017) och startar om; tills den servern är nåbar väntar appen och sidan öppnas inte. Logga in som admin med lösenordet som genereras vid första start och sparas som .password i appens datamapp; redigera den filen och starta om för att ändra det. Inga inloggningsuppgifter är paketerade. Den serverar okrypterad HTTP och hanterar dina MongoDB-inloggningsuppgifter och data, så använd den endast på ett pålitligt LAN och exponera den aldrig för internet. Första nedladdning cirka 62 MB."
+
+[el-gr]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "Το mongo-express είναι μια διαδικτυακή διεπαφή διαχείρισης MongoDB στο NAS TerraMaster σας, σε ένα μόνο κοντέινερ. Συσκευασμένο από την επίσημη εικόνα κοντέινερ mongo-express στο Docker Hub (MIT). Είναι διεπαφή διαχείρισης, όχι διακομιστής MongoDB: απαιτείται ο δικός σας διακομιστής MongoDB. Πριν από την πρώτη χρήση, επεξεργαστείτε το mongodb-url.txt στον φάκελο δεδομένων της εφαρμογής με το URL σύνδεσης MongoDB (προεπιλογή mongodb://127.0.0.1:27017) και επανεκκινήστε· μέχρι να είναι προσβάσιμος αυτός ο διακομιστής, η εφαρμογή περιμένει και η σελίδα δεν ανοίγει. Συνδεθείτε ως admin με τον κωδικό που δημιουργείται στην πρώτη εκκίνηση και αποθηκεύεται ως .password στον φάκελο δεδομένων της εφαρμογής· επεξεργαστείτε αυτό το αρχείο και επανεκκινήστε για να τον αλλάξετε. Δεν περιλαμβάνονται διαπιστευτήρια. Εξυπηρετεί απλό HTTP και χειρίζεται τα διαπιστευτήρια και τα δεδομένα MongoDB σας, επομένως χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 62 MB."
+
+[ro-ro]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express este o interfață de administrare MongoDB bazată pe web pe NAS-ul dvs. TerraMaster, într-un singur container. Ambalat din imaginea oficială de container mongo-express de pe Docker Hub (MIT). Este o interfață de administrare, nu un server MongoDB: este necesar propriul dvs. server MongoDB. Înainte de prima utilizare, editați mongodb-url.txt din folderul de date al aplicației cu URL-ul dvs. de conectare MongoDB (implicit mongodb://127.0.0.1:27017) și reporniți; până când acel server este accesibil, aplicația așteaptă și pagina nu se deschide. Conectați-vă ca admin cu parola generată la prima pornire și salvată ca .password în folderul de date al aplicației; editați acel fișier și reporniți pentru a o schimba. Nicio acreditare nu este ambalată. Servește HTTP simplu și gestionează acreditările și datele dvs. MongoDB, așa că folosiți-l doar într-o rețea LAN de încredere și nu îl expuneți niciodată la internet. Prima descărcare aproximativ 62 MB."
+
+[th-th]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express คืออินเทอร์เฟซการจัดการ MongoDB บนเว็บใน NAS TerraMaster ของคุณ ภายในคอนเทนเนอร์เดียว บรรจุจากอิมเมจคอนเทนเนอร์ mongo-express อย่างเป็นทางการบน Docker Hub (MIT) เป็นอินเทอร์เฟซการจัดการ ไม่ใช่เซิร์ฟเวอร์ MongoDB: ต้องใช้เซิร์ฟเวอร์ MongoDB ของคุณเอง ก่อนใช้งานครั้งแรก ให้แก้ไข mongodb-url.txt ในโฟลเดอร์ข้อมูลแอปเป็น URL การเชื่อมต่อ MongoDB ของคุณ (ค่าเริ่มต้น mongodb://127.0.0.1:27017) แล้วรีสตาร์ท จนกว่าเซิร์ฟเวอร์นั้นจะเข้าถึงได้ แอปจะรอและหน้าจะไม่เปิด เข้าสู่ระบบในชื่อ admin ด้วยรหัสผ่านที่สร้างเมื่อเริ่มต้นครั้งแรกและบันทึกเป็น .password ในโฟลเดอร์ข้อมูลแอป แก้ไขไฟล์นั้นและรีสตาร์ทเพื่อเปลี่ยน ไม่มีข้อมูลประจำตัวบรรจุอยู่ ให้บริการ HTTP ธรรมดาและจัดการข้อมูลประจำตัวและข้อมูล MongoDB ของคุณ ดังนั้นใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น และอย่าเปิดเผยสู่อินเทอร์เน็ต ดาวน์โหลดครั้งแรกประมาณ 62 MB"
+
+[vi-vn]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express là giao diện quản trị MongoDB trên web trên NAS TerraMaster của bạn, trong một container duy nhất. Được đóng gói từ image container mongo-express chính thức trên Docker Hub (MIT). Đây là giao diện quản trị, không phải máy chủ MongoDB: cần máy chủ MongoDB của riêng bạn. Trước lần sử dụng đầu tiên, hãy chỉnh sửa mongodb-url.txt trong thư mục dữ liệu ứng dụng thành URL kết nối MongoDB của bạn (mặc định mongodb://127.0.0.1:27017) và khởi động lại; cho đến khi máy chủ đó có thể truy cập được, ứng dụng sẽ chờ và trang không mở. Đăng nhập với tên admin bằng mật khẩu được tạo khi khởi động lần đầu và lưu dưới tên .password trong thư mục dữ liệu ứng dụng; chỉnh sửa tệp đó và khởi động lại để thay đổi. Không có thông tin đăng nhập nào được đóng gói. Nó phục vụ HTTP thuần và xử lý thông tin đăng nhập và dữ liệu MongoDB của bạn, vì vậy chỉ sử dụng trên LAN đáng tin cậy và không bao giờ để lộ ra internet. Tải xuống lần đầu khoảng 62 MB."
+
+[id-id]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express adalah antarmuka administrasi MongoDB berbasis web di NAS TerraMaster Anda, dalam satu kontainer. Dikemas dari image kontainer mongo-express resmi di Docker Hub (MIT). Ini adalah antarmuka admin, bukan server MongoDB: server MongoDB Anda sendiri diperlukan. Sebelum penggunaan pertama, edit mongodb-url.txt di folder data aplikasi menjadi URL koneksi MongoDB Anda (default mongodb://127.0.0.1:27017) dan mulai ulang; hingga server tersebut dapat dijangkau, aplikasi menunggu dan halaman tidak terbuka. Masuk sebagai admin dengan kata sandi yang dibuat saat pertama kali dimulai dan disimpan sebagai .password di folder data aplikasi; edit file tersebut dan mulai ulang untuk mengubahnya. Tidak ada kredensial yang dikemas. Aplikasi ini menyajikan HTTP biasa dan menangani kredensial serta data MongoDB Anda, jadi gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 62 MB."
+
+[ar-sa]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express هي واجهة إدارة MongoDB على الويب على جهاز TerraMaster NAS الخاص بك، في حاوية واحدة. مُعبأة من صورة حاوية mongo-express الرسمية على Docker Hub (MIT). إنها واجهة إدارة وليست خادم MongoDB: يلزم خادم MongoDB الخاص بك. قبل الاستخدام الأول، حرّر mongodb-url.txt في مجلد بيانات التطبيق إلى عنوان URL لاتصال MongoDB الخاص بك (الافتراضي mongodb://127.0.0.1:27017) وأعد التشغيل؛ حتى يصبح ذلك الخادم قابلًا للوصول، ينتظر التطبيق ولا تُفتح الصفحة. سجّل الدخول باسم admin بكلمة المرور التي تُنشأ عند أول تشغيل وتُحفظ باسم .password في مجلد بيانات التطبيق؛ حرّر ذلك الملف وأعد التشغيل لتغييرها. لا توجد بيانات اعتماد مُعبأة. يقدّم HTTP عاديًا ويتعامل مع بيانات اعتماد MongoDB وبياناتك، لذا استخدمه فقط على شبكة LAN موثوقة ولا تعرّضه للإنترنت أبدًا. التنزيل الأول حوالي 62 ميغابايت."
+
+[he-il]
+name = "mongo-express"
+auth = "__PUBLISHER__"
+descript = "mongo-express הוא ממשק ניהול MongoDB מבוסס אינטרנט ב-NAS TerraMaster שלך, במכל יחיד. ארוז מתמונת המכל הרשמית של mongo-express ב-Docker Hub (MIT). זהו ממשק ניהול, לא שרת MongoDB: נדרש שרת MongoDB משלך. לפני השימוש הראשון, ערוך את mongodb-url.txt בתיקיית נתוני האפליקציה לכתובת ה-URL של חיבור MongoDB שלך (ברירת מחדל mongodb://127.0.0.1:27017) והפעל מחדש; עד שאותו שרת יהיה נגיש, האפליקציה ממתינה והדף לא נפתח. היכנס בשם admin עם הסיסמה שנוצרת בהפעלה הראשונה ונשמרת בשם .password בתיקיית נתוני האפליקציה; ערוך קובץ זה והפעל מחדש כדי לשנותה. לא ארוזים פרטי כניסה. הוא מגיש HTTP רגיל ומטפל בפרטי הכניסה ובנתוני MongoDB שלך, לכן השתמש בו רק ברשת LAN מהימנה ולעולם אל תחשוף אותו לאינטרנט. הורדה ראשונה כ-62 MB."
