@@ -12,18 +12,22 @@ services:
     image: mongo-express:1.0.2-20-alpine3.19
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image declares no User.
+    # Runs as 1000:1000; the TOS installer chowns the
+    # data folder to this user.
+    user: "1000:1000"
+    # /data holds the user-editable MongoDB connection
+    # URL (mongodb-url.txt, seeded on first start), the
+    # generated Basic-auth password (.password) and the
+    # generated session/cookie secrets. Mounting the TOS
+    # data folder keeps them across restarts and
+    # upgrades. An empty folder is safe: the command
+    # below seeds every file on first start (verified
+    # live). mongo-express is a MongoDB administration
+    # UI, not a MongoDB server: a MongoDB server of your
+    # own is required, and mongodb-url.txt must point at
+    # it before the page opens (see the .lang).
     volumes:
-      # /data holds the user-editable MongoDB connection
-      # URL (mongodb-url.txt, seeded on first start), the
-      # generated Basic-auth password (.password) and the
-      # generated session/cookie secrets. Mounting the TOS
-      # data folder keeps them across restarts and
-      # upgrades. An empty folder is safe: the command
-      # below seeds every file on first start (verified
-      # live). mongo-express is a MongoDB administration
-      # UI, not a MongoDB server: a MongoDB server of your
-      # own is required, and mongodb-url.txt must point at
-      # it before the page opens (see the .lang).
       - /Volume1/DockerAppData/__APP_ID__/data:/data
     # Web UI port only (8081 inside the container): the
     # administration UI is served from this one port.
