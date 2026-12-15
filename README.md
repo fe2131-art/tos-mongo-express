@@ -1,52 +1,33 @@
 # mongo-express for TOS 7 (TerraMaster App Center package)
 
-A TOS 7 **Docker application package** for
-[mongo-express](https://github.com/mongo-express/mongo-express)
-— a web-based MongoDB administration UI — for
-TerraMaster NAS devices running TOS 7.0+.
-
-Single container. This is an admin UI, not a
-MongoDB server: your own MongoDB server is
-required. Before first use, edit
-`mongodb-url.txt` in the app folder to your
-connection URL and restart; until that server is
-reachable the app waits and the page does not
-open. Sign in as `admin` with the password
-generated on first start and saved as `.password`
-in the app folder; no credential is packaged.
-Packaged from the official Docker Hub image,
-`mongo-express:1.0.2-20-alpine3.19`
-(amd64 + arm64).
-
-## License
-
-mongo-express is released under the **MIT**
-license; see `upstream-LICENSE.txt`.
-
-## First run
-
-It serves plain HTTP and handles MongoDB
-credentials and data, so use it only on a trusted
-LAN and never expose it to the internet. The
-first download is about 62 MB.
+A TOS 7 Docker application package for mongo-express 1.0.2-1,
+packaged unmodified from the official upstream Docker image.
+Official site: https://github.com/mongo-express/mongo-express
+Help / documentation: https://github.com/mongo-express/mongo-express
+Source repository: https://github.com/fe2131-art/tos-mongo-express
+Publisher: fe2131-art
 
 ## Package contents
 
-The submitted package
-(`mongo-express-fe2131art.tar.gz`, one per
-architecture) contains `config.ini`,
-`docker-compose.yml`,
-`mongo-express-fe2131art.lang` and
-`mongo-express-fe2131art.svg`. Run
-`python3 build_packages.py` to rebuild both
-architecture archives deterministically into
-`dist/`; the rebuild is byte-identical to the
-submitted packages.
+The submitted package (`mongo-express-fe2131art.tar.gz`, attached to this
+repository's Releases) contains exactly four files at the root:
+`config.ini`, `mongo-express-fe2131art.lang`, `mongo-express-fe2131art.svg` and
+`docker-compose.yml`, per Chapter 9 of the TOS 7 Application
+Development Guide. This repository holds the package sources
+(`src/`), the build script (`build_packages.py`) and the upstream
+licence text (`upstream-LICENSE.txt`).
 
 ## Privacy policy
 
-Privacy policy: this package stores all application data only in its TOS data folder on this NAS. The packager collects no personal data. Retention period: data is retained only until the user deletes it in the application or uninstalls with data deletion; nothing is retained by the packager. User rights: users can access, correct and delete all of their data at any time through the application and the NAS file manager. Deletion channel: delete the data in the application, remove the app data folder in the NAS file manager, or uninstall with data deletion. Third-party sharing: no data is shared with third parties except as stated in the third-party API disclosure below, and the data actually sent at runtime is limited to what that disclosure states. Security measures: keep the NAS and this application updated, protect the NAS account with a strong password, and use the application on a trusted network. Privacy policy URL: https://github.com/fe2131-art/tos-mongo-express#privacy-policy
+Privacy policy: this package stores all application data only in its TOS data folder on this NAS. The packager collects no personal data. Retention period: data is retained only until the user deletes it in the application or uninstalls with data deletion; nothing is retained by the packager. User rights: users can access, correct and delete all of their data at any time through the application and the NAS file manager. Deletion channel: delete the data in the application, remove the app data folder in the NAS file manager, or uninstall with data deletion. Third-party sharing: no data is shared with third parties except as stated in the third-party API disclosure below, and the data actually sent at runtime is limited to what that disclosure states. Security measures: keep the NAS and this application updated, protect the NAS account with a strong password, and use the application on a trusted network as described above. Privacy policy URL: https://github.com/fe2131-art/tos-mongo-express#privacy-policy Licence: packaged unmodified from the official upstream Docker image under the MIT licence; the full licence text and attribution are in the public source repository https://github.com/fe2131-art/tos-mongo-express (upstream-LICENSE.txt) and all trademarks belong to their owners. Third-party API disclosure: connects only to the MongoDB servers the admin configures.
+
+## Licence
+
+Upstream licence: MIT
+(full text in `upstream-LICENSE.txt`). This packaging is not
+affiliated with or endorsed by the upstream project; all
+trademarks belong to their owners.
 
 ## Third-party API disclosure
 
-Third-party API disclosure: this packaging adds no third-party API calls, analytics or telemetry of its own. Any external connections are made by the upstream application itself as part of its own features (such as integrations, notifications or update checks that the user configures or enables), sending only the data needed for those features to the destinations involved; see the upstream documentation linked above for details.
+Third-party API disclosure: connects only to the MongoDB servers the admin configures.
